@@ -1,8 +1,8 @@
 # Save the Burnt Rice: A Three-Step Kitchen Rescue
 
-![License](https://img.shields.io/github/license/kampungamanah/burnt-rice-b24)
-![Top language](https://img.shields.io/github/languages/top/kampungamanah/burnt-rice-b24)
-![Last commit](https://img.shields.io/github/last-commit/kampungamanah/burnt-rice-b24)
+[![make.fun](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
+[![rank](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/kampungamanah/burnt-rice-b24/rank.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
+[![reward](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/kampungamanah/burnt-rice-b24/reward.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
 
 When the bottom catches, the top of the pot is usually still good — the damage spreads mainly through trapped steam and careless stirring. This small program prints a rescue built around that fact.
 
